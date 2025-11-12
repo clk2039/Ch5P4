@@ -1,6 +1,6 @@
 /*
 File name: Ch5P4.cpp
-Github URL:
+Github URL: https://github.com/clk2039/Ch5P4.git
 Programmer: Kit Miller
 Date: November 2025
 Requirements: Write a program that uses a loop to display Pattern A, followed by another loop to display Pattern B.
